@@ -1,0 +1,29 @@
+
+# Virtual environment
+cv_env/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Original dataset
+data/raw/images/
+data/raw/carinthia.csv
+
+# Generated augmented images
+data/processed/augmented/
+
+# Model checkpoints
+models/*.pth
+
+# Temporary files
+*.log
+*.tmp
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# IDE settings
+.vscode/
+data/processed/*.csv
